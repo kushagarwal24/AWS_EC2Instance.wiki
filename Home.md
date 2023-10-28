@@ -1,8 +1,11 @@
 EC2
 ----
 -> Amazon EC2 provides scalable computing capacity in AWS cloud.
+
 -> We can create instance according to our need and own configuration.
+
 -> We can create as many as EC2 instance by configuring security, network and manage storage.
+
 -> EC2 can se scaleup and scaledown.
 -> EC2 instance is having two storage options : "EBS" and "instance store".
 -> By default, max size to create EC2 instance in per region is 20. We can increase this limit by request in AWS.
