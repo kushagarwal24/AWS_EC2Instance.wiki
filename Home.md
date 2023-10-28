@@ -68,10 +68,16 @@ Pricing of EC2 instance =>
 
 Question 1: We cannot change the region of reserved instance. 
             Yes
+
+
+
 Question 2:  How can I change the configuration in Convertable RI
 	-> through AWS management console.
 				OR
 	-> Get Reserved Instance Management Quota.
+
+
+
 Question 3: Do I need to pay a fee when I exchange my Convertable RI
     -> No fee for change but fee for chanhe in configuration of instance will apply.
 		
