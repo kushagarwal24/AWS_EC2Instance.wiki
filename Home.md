@@ -66,12 +66,13 @@ Pricing of EC2 instance =>
 		- It enables you to purchase capacity reservations that re use on a daily, weekly, or monthly basis.
 		- You pay, for the time that the instance are scheduled , even if you are not using them.
 
-# We cannot change the region of reserved instance.
-# How can I change the configuration in Convertable RI
+Question 1: We cannot change the region of reserved instance. 
+            Yes
+Question 2:  How can I change the configuration in Convertable RI
 	-> through AWS management console.
 				OR
 	-> Get Reserved Instance Management Quota.
-# Do I need to pay a fee when I exchange my Convertable RI
+Question 3: Do I need to pay a fee when I exchange my Convertable RI
     -> No fee for change but fee for chanhe in configuration of instance will apply.
 		
 3.On Spot Instance-
@@ -369,3 +370,17 @@ EC2 metadata =>
 
 Placement Groups =>
 ----------------------
+-> It is a logical grouping or cluster of instance in selected AWS region.
+-> It is of 3 types-
+1.Cluster = Low latencey + single AZ.
+			Means all EC2 will be in same RACK and same AZ.
+			Pros : Great N/W ( 10 GBPS)
+			Cons : If RACK fail, all instances get lost.
+2.Spread =  Place small group of instance acorss underlying H/W.
+			Group of EC2 instances in multiple or different AZs under a RACK.
+			Pros : Can spread acorss multiple AZ.
+			       Low risk in case of failure.
+		    Cons : Limited to 7 instance per AZ.
+3.Parition = Spread instance acorss many different partition within AZ.
+		     Can have 7 partitions per AZ.
+			 Upto 100 EC2 instances in per partition.
